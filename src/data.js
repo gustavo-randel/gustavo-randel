@@ -4,7 +4,7 @@
 const { colors } = require('./theme');
 
 module.exports = {
-  user: 'gustavo-randel',
+  user: 'randelrandel',
   startedProgramming: '11/02/2025',
   repoQuantity: 5,
   header: {
