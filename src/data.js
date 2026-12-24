@@ -14,7 +14,7 @@ module.exports = {
       color: colors.lightSecondary.base,
       logoColor: colors.lightSecondary.over,
     },
-    description: "👋 Heyyy! I'm Gustavo Randel, a brazilian programmer.",
+    description: "👋 Heyyy! I'm Randel, a brazilian programmer.",
     badges: [
       {
         type: 'badge',
